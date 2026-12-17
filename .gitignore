@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+estudiantes.json
+estudiantes.json.tmp
+.venv/
+.vscode/
+.DS_Store
